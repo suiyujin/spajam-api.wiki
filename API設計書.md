@@ -1,9 +1,9 @@
 #API設計書
 ##GET
-###ユーザー情報取得
+###モンスター情報取得
 **エンドポイント**
 
-ドメイン/user
+ドメイン/monstar
 
 **リクエストパラメータ**
 
@@ -18,12 +18,11 @@
 |result|true||
 |data|Object||
 |data/uuid|string||
-|data/name|string||
-|data/weight|float||
-|data/height|float||
+|data/name|string|モンスター名|
 |data/sex|int|性別(男:0, 女:1)|
 |data/age|int||
-|data/lifespan|int|寿命(◯◯歳)|
+|data/hp|float|HP|
+|data/decrease_rate|float|どのくらい減らすか|
 
 **ステータスコード**
 
@@ -77,7 +76,6 @@
 |data/uuid|string|UUID|
 |data/illnesses/id|int|病気のID|
 |data/illnesses/name|string|病名|
-|data/illnesses/outbreak_rate|float|発症率|
 |data/illnesses/recommends/name|string|レコメンドされたアイテム名|
 |data/illnesses/recommends/param|float|レコメンドされたアイテムにより発病確率がどのくらい下がるか|
 
@@ -89,20 +87,18 @@
 
 ##POST
 
-###ユーザー登録
+###モンスター登録
 
 **エンドポイント**
 
-ドメイン/user/create
+ドメイン/monstar/create
 
 **リクエストパラメータ**
 
 |パラメータ|型|必須|デフォルト値|サンプル値|説明|
 |---|---|---|---|---|---|
 |uuid|string|o|-|DSA421402131FSAOFS|アプリ固有のID|
-|name|string|x|名称未設定|武田|ユーザー名|
-|weight|float|x|-|70.0|体重|
-|height|float|x|-|170.0|身長|
+|name|string|x|名称未設定|武田ドラゴン|モンスター名|
 |sex|int|x|-|0|性別(男:0, 女:1)|
 |age|int|x|-|24|年齢|
 
