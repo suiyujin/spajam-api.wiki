@@ -9,7 +9,7 @@
 
 |パラメータ|型|必須|デフォルト値|サンプル値|説明|
 |---|---|---|---|---|---|
-|uuid|string|o|-|DSA421402131FSAOFS|アプリ固有のID|
+|uuid|string|o|-|test|アプリ固有のID|
 
 **レスポンス**
 
@@ -18,6 +18,7 @@
 |result|true||
 |data|Object||
 |data/uuid|string||
+|data/monstar/id|int|モンスターID|
 |data/monstar/name|string|モンスター名|
 |data/monstar/sex|int|性別(男:0, 女:1)|
 |data/monstar/age|int||
@@ -66,7 +67,7 @@
 
 |パラメータ|型|必須|デフォルト値|サンプル値|説明|
 |---|---|---|---|---|---|
-|uuid|string|o|-|DSA421402131FSAOFS|アプリ固有のID|
+|uuid|string|o|-|test|アプリ固有のID|
 
 **レスポンス**
 
@@ -98,7 +99,7 @@
 
 |パラメータ|型|必須|デフォルト値|サンプル値|説明|
 |---|---|---|---|---|---|
-|uuid|string|o|-|DSA421402131FSAOFS|アプリ固有のID|
+|uuid|string|o|-|test|アプリ固有のID|
 |name|string|o|名称未設定|武田ドラゴン|モンスター名|
 |sex|int|o|-|0|性別(男:0, 女:1)|
 |age|int|o|-|24|年齢|
@@ -126,7 +127,7 @@
 
 |パラメータ|型|必須|デフォルト値|サンプル値|説明|
 |---|---|---|---|---|---|
-|uuid|string|o|-|DSA421402131FSAOFS|アプリ固有のID|
+|uuid|string|o|-|test|アプリ固有のID|
 |food_id|int|o|-|1|料理のID|
 
 **レスポンス**
