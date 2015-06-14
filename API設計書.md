@@ -105,6 +105,7 @@
 |result|true||
 |data|Object||
 |data/uuid|string|UUID|
+|data/monstar/id|int|モンスターID|
 |data/monstar/name|string|モンスター名|
 |data/monstar/level|int|モンスターの到達レベル|
 |data/illness/id|int|主要な病気ID|
